@@ -1,0 +1,1 @@
+Welcome to the wiki for Wign 2.0!
