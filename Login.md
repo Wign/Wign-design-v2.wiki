@@ -55,6 +55,8 @@ Og ikke mindst i HTTP Headers:
   "Authorization": "Bearer eyJ0...<Hele access_token her>"
 }
 ```
+Det skal ske her i Playground eller lignende steder i andre softwares.
+<img width="1411" alt="Skærmbillede 2020-01-08 18 09 09" src="https://user-images.githubusercontent.com/6329700/71999866-73305880-3242-11ea-91a2-51867ef1d6a7.png">
 
 Så vil du kunne lave requests og kalds der ellers vil kræve logins. Systemet vil også kunne finde dig ved lighthouse's `$context->user()` eller ved brug af `Auth()::user()`.
 
